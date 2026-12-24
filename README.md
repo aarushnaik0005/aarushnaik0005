@@ -2,13 +2,6 @@
 
 I enjoy **competitive programming** and building small tools that make everyday tasks easier.
 
-### Can you spot the sorting algorithm?
+### Contribution snake
 
-<img src="./skyline.svg" width="100%" alt="A gold building moves left past taller buildings. The buildings on its left stay sorted by height.">
-
-<details>
-<summary>Reveal the answer</summary>
-
-**Insertion sort.** Each gold building slides left past its taller neighbors. When it lands, everything up to that point is sorted by height.
-
-</details>
+<img src="./snake.svg" width="100%" alt="A golden snake weaves through my GitHub calendar and eats each day I contributed.">
